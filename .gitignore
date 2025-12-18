@@ -1,0 +1,12 @@
+# Dependencies
+front/node_modules/
+back/node_modules/
+
+#Environment variables
+.env
+front/.env
+back/.env
+
+# Build outputs
+front/dist/
+back/build/
